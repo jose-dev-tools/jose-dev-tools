@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A81D33,100:5865F2&height=200&section=header&text=Jose%20Hernandez&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=jose-dev-tools&descAlignY=65&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A81D33,100:5865F2&height=200&section=header&text=Jose%20Hernandez&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=myjosedev&descAlignY=65&descSize=18" width="100%" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=5865F2&center=true&vCenter=true&width=500&lines=Desarrollador+Linux+%26+Web;Apps+m%C3%B3viles+con+Flutter;Herramientas+propias+para+negocios+locales" />
 
@@ -33,8 +33,8 @@
 
 | Proyecto | Descripción | Lenguaje |
 | :--- | :--- | :---: |
-| 🔑 **[passgen-simple](https://github.com/jose-dev-tools/passgen-simple)** | Gestor offline de contraseñas y API tokens con almacenamiento cifrado. | `Python` |
-| 📱 **[OnePlus-Nord-N10-Kali-NetHunter](https://github.com/jose-dev-tools/OnePlus-Nord-N10-Kali-NetHunter)** | Kali NetHunter + TWRP + Root para OnePlus Nord N10 5G. | `Shell` |
+| 🔑 **[passgen-simple](https://github.com/myjosedev/passgen-simple)** | Gestor offline de contraseñas y API tokens con almacenamiento cifrado. | `Python` |
+| 📱 **[OnePlus-Nord-N10-Kali-NetHunter](https://github.com/myjosedev/OnePlus-Nord-N10-Kali-NetHunter)** | Kali NetHunter + TWRP + Root para OnePlus Nord N10 5G. | `Shell` |
 
 ---
 
@@ -42,18 +42,18 @@
 
 ### 📊 Estadísticas
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jose-dev-tools&show_icons=true&hide_border=true&theme=tokyonight&title_color=5865F2&icon_color=A81D33" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jose-dev-tools&layout=compact&hide_border=true&theme=tokyonight&title_color=5865F2" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=myjosedev&show_icons=true&hide_border=true&theme=tokyonight&title_color=5865F2&icon_color=A81D33" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myjosedev&layout=compact&hide_border=true&theme=tokyonight&title_color=5865F2" />
 
 ### 🐍 Actividad
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jose-dev-tools/jose-dev-tools/output/github-contribution-grid-snake-dark.svg">
-  <img alt="snake" src="https://raw.githubusercontent.com/jose-dev-tools/jose-dev-tools/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myjosedev/myjosedev/output/github-contribution-grid-snake-dark.svg">
+  <img alt="snake" src="https://raw.githubusercontent.com/myjosedev/myjosedev/output/github-contribution-grid-snake.svg">
 </picture>
 
 <br/><br/>
-<img src="https://komarev.com/ghpvc/?username=jose-dev-tools&color=5865F2&style=flat-square&label=Visitas" />
+<img src="https://komarev.com/ghpvc/?username=myjosedev&color=5865F2&style=flat-square&label=Visitas" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5865F2,100:A81D33&height=100&section=footer" width="100%" />
 </div>
